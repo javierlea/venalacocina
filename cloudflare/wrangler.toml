@@ -1,0 +1,15 @@
+name = "venalacocina-feeds-api"
+main = "src/worker.js"
+compatibility_date = "2026-04-27"
+workers_dev = true
+preview_urls = false
+
+[[d1_databases]]
+binding = "DB"
+database_name = "venalacocina-feeds"
+database_id = "7653fb1e-421f-47e8-bada-4d6dbcec2aba"
+
+[vars]
+ALLOWED_ORIGINS = "https://www.venalacocina.com,https://venalacocina.com"
+FEED_TIMEOUT_MS = "4000"
+# ADMIN_TOKEN configurar como secreto: wrangler secret put ADMIN_TOKEN
